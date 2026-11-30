@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Кустос — инструменты, которые берегут время</title>
-<meta name="description" content="Независимая разработка: Telegram-боты и веб-приложения. ANTI_SPAM Bot для модерации групп и трекер малыша «Лад».">
+<meta name="description" content="Независимая разработка: Telegram-боты и веб-приложения. ANTI_SPAM Bot, трекер малыша «Лад» и AI Lab — обучалка по искусственному интеллекту.">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.png" type="image/png">
 <style>
@@ -73,6 +73,18 @@
   .cta-band h3{font-size:clamp(24px,3.4vw,38px);letter-spacing:-.04em;font-weight:600}
   .cta-band p{margin-top:8px;color:#9ba0a9;font-size:15px}
   .round{width:60px;height:60px;border-radius:50%;background:var(--lime);color:#0a0b08;display:grid;place-items:center;font-size:20px;text-decoration:none;flex:none}
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;
+    margin-top:52px;padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .contact h2{margin-top:14px;font-size:clamp(30px,4vw,44px);letter-spacing:-.04em;font-weight:600}
+  .contact-copy p{margin-top:14px;max-width:420px;color:#9ba0a9;font-size:15px;line-height:1.65}
+  .contact-links{display:flex;flex-direction:column;gap:10px}
+  .contact-link{display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:16px 18px;border:1px solid var(--line);border-radius:14px;
+    background:var(--card);color:var(--ink);text-decoration:none;transition:border-color .2s,background .2s}
+  .contact-link:hover{border-color:#3a4030;background:#12150f}
+  .contact-link b{display:block;font-size:15px;font-weight:600}
+  .contact-link small{display:block;margin-top:3px;color:var(--muted);font-size:12px}
+  .contact-link .ca{color:var(--lime);font-size:18px}
   footer{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0 40px;color:#6f747d;font-size:13px;flex-wrap:wrap}
   footer .fl{display:flex;gap:22px;flex-wrap:wrap}
   footer a{color:inherit;text-decoration:none}
@@ -85,13 +97,14 @@
     .stats{grid-template-columns:1fr 1fr}
     .approach{grid-template-columns:1fr}
     .cta-band{flex-direction:column;align-items:flex-start;padding:26px}
+    .contact{grid-template-columns:1fr;gap:28px;padding:30px 0}
     h1{font-size:46px}
   }
 </style>
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://kustos.ru/">
     <meta property="og:title" content="Кустос — инструменты, которые берегут время">
-    <meta property="og:description" content="Независимая разработка: Telegram-боты и веб-приложения. ANTI_SPAM Bot и трекер малыша «Лад».">
+    <meta property="og:description" content="Независимая разработка: Telegram-боты и веб-приложения. ANTI_SPAM Bot, трекер малыша «Лад» и AI Lab.">
     <meta property="og:image" content="https://kustos.ru/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
 <!-- Yandex.Metrika counter -->
@@ -123,7 +136,7 @@
 <div class="wrap">
   <header>
     <a class="brand" href="/"><span class="mark">К</span> КУСТОС</a>
-    <nav><a href="#projects">Проекты</a><a href="#approach">Подход</a><a href="about.html">О себе</a><a href="mailto:zakharsakharov03@yandex.ru">Контакты</a></nav>
+    <nav><a href="#projects">Проекты</a><a href="#approach">Подход</a><a href="about.html">О себе</a><a href="#contacts">Контакты</a></nav>
     <div class="head-right">
       <a class="mail" href="mailto:zakharsakharov03@yandex.ru">zakharsakharov03@yandex.ru</a>
       <a class="pill" href="https://t.me/Lad_passed_bot">Написать</a>
@@ -144,7 +157,7 @@
     <aside>
       <div class="side-card">
         <div class="side-title">Сейчас в работе</div>
-        <div class="side-row"><b>02</b><span>проекта в работе</span></div>
+        <div class="side-row"><b>03</b><span>проекта в работе</span></div>
         <div class="side-row"><b>Telegram</b><span>основная платформа</span></div>
         <div class="side-row"><b>Полный цикл</b><span>от идеи до деплоя</span></div>
         <div class="side-note">Один разработчик: дизайн, код, сервер и поддержка — без посредников.</div>
@@ -153,7 +166,7 @@
   </section>
 
   <section class="stats">
-    <div class="stat"><b>2</b><span>своих проекта</span></div>
+    <div class="stat"><b>3</b><span>своих проекта</span></div>
     <div class="stat"><b>Telegram</b><span>боты и модерация</span></div>
     <div class="stat"><b>PWA</b><span>веб-приложения</span></div>
     <div class="stat"><b>RU / EN</b><span>два языка</span></div>
@@ -161,22 +174,29 @@
 
   <div class="section-head" id="projects">
     <h2>Проекты</h2>
-    <span>Два проекта</span>
+    <span>Три проекта</span>
   </div>
 
   <section class="projects">
-    <a class="project" href="https://t.me/ANTI_SPAM_MWKbot">
+    <a class="project" href="/bot/">
       <div class="num">01</div>
       <div class="p-name"><span>🛡️</span> ANTI_SPAM Bot</div>
       <div class="p-desc">Модерация Telegram-групп: фильтр спама, OCR по картинкам, прогрессивные наказания и статистика.</div>
       <div class="tags"><span class="tag">Telegram</span><span class="tag">ML</span></div>
       <div class="arr">↗</div>
     </a>
-    <a class="project" href="https://baby.kustos.ru/baby/">
+    <a class="project" href="https://baby.kustos.ru/">
       <div class="num">02</div>
       <div class="p-name"><span>🌗</span> Лад</div>
       <div class="p-desc">Трекер малыша: сон, кормления, прогулки, статистика и PDF-отчёт для врача. Семейный доступ.</div>
       <div class="tags"><span class="tag">PWA</span><span class="tag">FastAPI</span></div>
+      <div class="arr">↗</div>
+    </a>
+    <a class="project" href="https://radar.kustos.ru/">
+      <div class="num">03</div>
+      <div class="p-name"><span>🧠</span> AI Lab</div>
+      <div class="p-desc">Обучалка по искусственному интеллекту: программа, уроки, практика в Jupyter и GPU-ноутбук. Доступ по приглашению.</div>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Jupyter</span><span class="tag">GPU</span></div>
       <div class="arr">↗</div>
     </a>
   </section>
@@ -195,19 +215,34 @@
       <p>Мониторинг, резервные копии и обновления. Продукт продолжает жить после запуска.</p></div>
   </section>
 
-  <section class="cta-band">
-    <div>
-      <h3>Есть задача?</h3>
-      <p>Расскажите — предложу план и оценку.</p>
+  <section class="contact" id="contacts">
+    <div class="contact-copy">
+      <div class="eyebrow"><span class="dot"></span> Контакты</div>
+      <h2>Есть задача?</h2>
+      <p>Расскажите, что нужно сделать — предложу план и оценку. Или посмотрите мой опыт и стек в резюме.</p>
     </div>
-    <a class="round" href="mailto:zakharsakharov03@yandex.ru">↗</a>
+    <div class="contact-links">
+      <a class="contact-link" href="https://resume.kustos.ru" target="_blank" rel="noopener">
+        <span><b>Резюме</b><small>опыт, стек, проекты</small></span>
+        <span class="ca">↗</span>
+      </a>
+      <a class="contact-link" href="mailto:zakharsakharov03@yandex.ru">
+        <span><b>Почта</b><small>zakharsakharov03@yandex.ru</small></span>
+        <span class="ca">↗</span>
+      </a>
+      <a class="contact-link" href="https://t.me/Lad_passed_bot">
+        <span><b>Telegram</b><small>@Lad_passed_bot</small></span>
+        <span class="ca">↗</span>
+      </a>
+    </div>
   </section>
 
   <footer>
     <span>© 2026 Кустос · сделано вручную</span>
     <div class="fl">
-      <a href="https://baby.kustos.ru/baby/">Приложение «Лад»</a>
+      <a href="https://baby.kustos.ru/">Приложение «Лад»</a>
       <a href="https://baby.kustos.ru/baby/privacy.html">Политика</a>
+      <a href="https://resume.kustos.ru">Резюме</a>
       <a href="account.html">Аккаунт</a>
     </div>
   </footer>
